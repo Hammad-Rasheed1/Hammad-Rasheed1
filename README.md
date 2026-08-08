@@ -1,16 +1,33 @@
-## Hi there 👋
+# Hi, I'm Hammad Rasheed 👋
 
-<!--
-**Hammad-Rasheed1/Hammad-Rasheed1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### React Native Developer | Mobile App Developer
 
-Here are some ideas to get you started:
+I build modern and user-focused mobile applications for Android and iOS.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Tech Stack
+
+- React Native
+- React
+- TypeScript
+- JavaScript
+- Firebase
+- Redux Toolkit
+- Node.js
+- REST APIs
+- Socket.IO
+- Git & GitHub
+
+## 💼 What I Work On
+
+- 📱 Mobile application development
+- 🔐 Authentication & user flows
+- 🔔 Push notifications
+- 📍 Maps & location-based features
+- 💳 Payment integrations
+- ⚡ Real-time features
+- 🎨 Modern UI development
+
+## 📫 Connect With Me
+
+- LinkedIn: https://www.linkedin.com/in/hammad2212
+- Email: hammadrasheed000@gmail.com
