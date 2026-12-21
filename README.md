@@ -1,33 +1,41 @@
 # Hi, I'm Hammad Rasheed 👋
 
-### React Native Developer | Mobile App Developer
+**React Native Developer | Mobile Software Engineer | Android & iOS**
 
-I build modern and user-focused mobile applications for Android and iOS.
+Based in Lahore, Pakistan · Open to local and international remote opportunities
 
-## 🚀 Tech Stack
+I have 2.5+ years of professional experience developing and maintaining production cross-platform mobile applications. My work spans service marketplaces, AI-powered mobile experiences, education, wellness and location-based applications.
 
-- React Native
-- React
-- TypeScript
-- JavaScript
-- Firebase
-- Redux Toolkit
-- Node.js
-- REST APIs
-- Socket.IO
-- Git & GitHub
+I enjoy solving practical mobile engineering problems—from reliable authentication and real-time features to production debugging and app releases.
 
-## 💼 What I Work On
+## Technical skills
 
-- 📱 Mobile application development
-- 🔐 Authentication & user flows
-- 🔔 Push notifications
-- 📍 Maps & location-based features
-- 💳 Payment integrations
-- ⚡ Real-time features
-- 🎨 Modern UI development
+| Area | Technologies and experience |
+| --- | --- |
+| Mobile | React Native, React, JavaScript, TypeScript, React Navigation |
+| State & storage | Redux, AsyncStorage |
+| Backend integration | REST APIs, Firebase Authentication, Firestore, push notifications, Socket.IO |
+| Native & platform features | Google Maps, background GPS tracking, social login, payment gateways |
+| Builds & releases | Expo, EAS Build, Android and iOS build configuration, signed APK/AAB, Google Play and App Store releases |
+| Engineering | Modular architecture, reusable components, performance optimization, Git, GitHub, production debugging, unit testing and PostHog |
 
-## 📫 Connect With Me
+## Selected professional projects
 
-- LinkedIn: https://www.linkedin.com/in/hammad2212
-- Email: hammadrasheed000@gmail.com
+These are applications I contributed to professionally. Employer-owned source code is not published here.
+
+| Project | Domain and scope |
+| --- | --- |
+| WORX.az | Two-sided service marketplace with booking, provider matching, real-time updates, maps, payments and notifications. My work includes token renewal, app update policies, payment troubleshooting, production debugging and release management. |
+| Pryzm | AI-powered outfit generation, digital closet and daily look planning. |
+| Yappi | Gamified language learning, quizzes, progression and streak tracking. |
+| Journey | Wellness application with mood tracking, guided activities and progress monitoring. |
+| RacePace | Real-time walking speed tracking with light and dark themes. |
+
+## Public code
+
+- [VAGARY-v1](https://github.com/Hammad-Rasheed1/VAGARY-v1) — an early React Native grocery price-comparison app UI prototype, featuring onboarding and account-related screens.
+
+## Connect with me
+
+- [LinkedIn](https://www.linkedin.com/in/hammad-rasheed-000/)
+- [Email](mailto:hammadrasheed000@gmail.com)
