@@ -8,6 +8,14 @@ I have 2.5+ years of professional experience developing and maintaining producti
 
 I enjoy solving practical mobile engineering problems—from reliable authentication and real-time features to production debugging and app releases.
 
+## Featured public repository
+
+**[VAGARY-v1 — React Native UI prototype](https://github.com/Hammad-Rasheed1/VAGARY-v1)**
+
+Grocery price-comparison concept with onboarding, account screens, stack navigation and styled mobile UI. [Project documentation and setup](https://github.com/Hammad-Rasheed1/VAGARY-v1#readme).
+
+Professional applications below are listed separately from public source code.
+
 ## Technical skills
 
 | Area | Technologies and experience |
@@ -30,10 +38,6 @@ These are applications I contributed to professionally. Employer-owned source co
 | Yappi | Gamified language learning, quizzes, progression and streak tracking. |
 | Journey | Wellness application with mood tracking, guided activities and progress monitoring. |
 | RacePace | Real-time walking speed tracking with light and dark themes. |
-
-## Public code
-
-- [VAGARY-v1](https://github.com/Hammad-Rasheed1/VAGARY-v1) — an early React Native grocery price-comparison app UI prototype, featuring onboarding and account-related screens.
 
 ## Connect with me
 
