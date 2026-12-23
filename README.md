@@ -8,6 +8,8 @@ I have 2.5+ years of professional experience developing and maintaining producti
 
 I enjoy solving practical mobile engineering problems—from reliable authentication and real-time features to production debugging and app releases.
 
+**[Explore my portfolio and download my CV](https://hammad-rasheed.netlify.app/)** — published mobile apps, project contributions and technical experience.
+
 ## Featured public repository
 
 **[VAGARY-v1 — React Native UI prototype](https://github.com/Hammad-Rasheed1/VAGARY-v1)**
@@ -41,5 +43,6 @@ These are applications I contributed to professionally. Employer-owned source co
 
 ## Connect with me
 
-- [LinkedIn](https://www.linkedin.com/in/hammad-rasheed-000/)
+- [Portfolio & resume](https://hammad-rasheed.netlify.app/)
+- [LinkedIn](https://www.linkedin.com/in/hammad2212)
 - [Email](mailto:hammadrasheed000@gmail.com)
