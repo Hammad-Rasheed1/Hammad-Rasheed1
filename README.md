@@ -4,7 +4,7 @@
 
 Based in Lahore, Pakistan · Open to local and international remote opportunities
 
-I have 2.5+ years of professional experience developing and maintaining production cross-platform mobile applications. My work spans service marketplaces, AI-powered mobile experiences, education, wellness and location-based applications.
+I have 3 years of professional experience developing and maintaining production cross-platform mobile applications. My work spans service marketplaces, AI-powered mobile experiences, education, wellness and location-based applications.
 
 I enjoy solving practical mobile engineering problems—from reliable authentication and real-time features to production debugging and app releases.
 
